@@ -1,0 +1,10 @@
+/tmp/m5/MILITANTUM/expert_db.py:233: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fd1663e15d0>
+  conn.execute(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/m5/MILITANTUM/expert_db.py:233: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7fd1663e1300>
+  conn.execute(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+----------------------------------------------------------------------
+Ran 63 tests in 10.217s
+
+OK
