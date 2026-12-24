@@ -158,8 +158,7 @@ class MainWindow(QMainWindow):
         music = self.pages['music'][0]
         music.generation += 1
         music.player.stop()
-        music.player.setSource(__import__('PySide6.QtCore',fromlist=['QUrl']).QUrl())
-        music.key.clear()
+        music.player.setSource(__import__('PySide6.QtCore', fromlist=['QUrl']).QUrl())
         self.ctx.close_session()
         self.pending = None
         self.header.refresh_user()
